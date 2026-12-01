@@ -58,6 +58,9 @@ last  = FunctionExists("PinWorkerThreads") ? last.PinWorkerThreads() : last
 Prefetch(8, 4)
 ```
 
+### Real-World Sample Usage
+* **[MVTools2-D3D12](https://github.com/tordona/mvtools)** bundles `AvsAffinity.dll` alongside `mvtools2.dll` and integrates `PinWorkerThreads()` across its real-time `24 fps` → `60 fps` PotPlayer profiles ([`AviSynth/`](https://github.com/tordona/mvtools/tree/mvtools-d3d12/AviSynth) and [Profile Library](https://tordona.github.io/mvtools/#/profiles/README)).
+
 ---
 
 ## Installation & Documentation
